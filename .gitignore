@@ -1,0 +1,13 @@
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.ipynb_checkpoints/
+*.csv
+*.log
+.streamlit/config.toml
